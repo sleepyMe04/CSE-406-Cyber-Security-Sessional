@@ -1,4 +1,4 @@
-# Online 2: Stack Buffer Overflow with Canary Bypass
+# Online 1: Stack Buffer Overflow with Canary Bypass
 
 Exploits a stack buffer overflow in a vulnerable C program (`target.c`). The program reads a payload from `badfile` into a fixed-size stack buffer with an unbounded `strcpy`, guarded by a stack canary. The exploit overflows the buffer, rewrites the canary with its correct value so the check passes, and overwrites the return address to jump into injected shellcode that spawns a shell.
 
