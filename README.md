@@ -64,7 +64,3 @@ Everything here was uploaded through GitHub's web interface, so some large or bi
 - Offline 2: the target-server binaries are provided separately (one exceeds GitHub's upload limit).
 - Online 2: the lab target (a Docker image tar + spec PDF) is distributed as a password-protected archive.
 - Term Project: the final report PDF lives in the project's Google Drive.
-
-## Academic integrity
-
-This is coursework completed for CSE 406. It is shared for reference and portfolio purposes. Please follow your own institution's academic-integrity policies — do not copy it for a graded submission.
